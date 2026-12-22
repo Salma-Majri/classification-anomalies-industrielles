@@ -13,12 +13,12 @@
   ],
   "format": "RGB, valeurs 0-255, normalisation incluse dans le modèle",
   "metriques_test": {
-    "exactitude": 0.8627450980392157,
-    "f1_macro": 0.7489711934156378,
+    "exactitude": 0.9019607843137255,
+    "f1_macro": 0.8353132099967543,
     "rappel_par_classe": {
       "normal": 1.0,
-      "defaut_superficiel": 0.5,
-      "defaut_critique": 0.5
+      "defaut_superficiel": 0.6666666666666666,
+      "defaut_critique": 0.625
     }
   },
   "limites": [
