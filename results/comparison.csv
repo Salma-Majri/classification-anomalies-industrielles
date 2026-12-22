@@ -1,0 +1,3 @@
+modele,exactitude,f1_macro,precision_normal,rappel_normal,f1_normal,precision_defaut_superficiel,rappel_defaut_superficiel,f1_defaut_superficiel,precision_defaut_critique,rappel_defaut_critique,f1_defaut_critique
+baseline,0.725,0.28,0.725,1.0,0.841,0.0,0.0,0.0,0.0,0.0,0.0
+mobilenet,0.863,0.749,0.841,1.0,0.914,1.0,0.5,0.667,1.0,0.5,0.667
