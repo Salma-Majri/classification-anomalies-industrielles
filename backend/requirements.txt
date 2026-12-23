@@ -1,0 +1,12 @@
+# Versions used to train and save best_model.keras
+tensorflow==2.22.0
+keras==3.15.1
+
+# HTTP service, upload support and image processing
+fastapi>=0.115,<1
+pydantic>=2,<3
+uvicorn>=0.30,<1
+python-multipart>=0.0.20,<1
+numpy>=1.26,<3
+Pillow>=10,<14
+matplotlib>=3.8,<4
